@@ -1,0 +1,3 @@
+This is just me following along a [Python roguelike tutorial](https://www.rogueliketutorials.com/tutorials/tcod/v2/) as a relaxing way to hammer a bit more Python syntax into my brain so it's easier to pick up when I need it. Also an excuse to play with modern / idiomatic Python project set up, cool tools like `uv`, stuff like that.
+
+I've made a few changes where methods are deprecated or the tutorial does things I don't particularly like.
