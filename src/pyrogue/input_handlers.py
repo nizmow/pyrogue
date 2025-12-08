@@ -29,4 +29,4 @@ class MainGameEventHandler(EventHandler):
             case _:
                 pass
 
-        return Action()
+        return None
